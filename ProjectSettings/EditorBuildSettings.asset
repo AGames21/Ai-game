@@ -6,6 +6,6 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
-    path: Assets/Scenes/SampleScene.unity
-    guid: 0eca28980d174d5e9a3b5625647e4949
+    path: Assets/Scenes/Island.unity
+    guid: bc230590fa644b87897cd6522302bcc6
   m_configObjects: {}
